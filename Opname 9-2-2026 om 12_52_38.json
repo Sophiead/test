@@ -1,0 +1,349 @@
+{
+    "title": "Opname 9-2-2026 om 12:52:38",
+    "steps": [
+        {
+            "type": "setViewport",
+            "width": 488,
+            "height": 753,
+            "deviceScaleFactor": 1,
+            "isMobile": false,
+            "hasTouch": false,
+            "isLandscape": false
+        },
+        {
+            "type": "navigate",
+            "url": "https://x.com/home",
+            "assertedEvents": [
+                {
+                    "type": "navigation",
+                    "url": "https://x.com/home",
+                    "title": "(1) Startpagina / X"
+                }
+            ]
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "[data-testid='AppTabBar_Explore_Link'] > div"
+                ],
+                [
+                    "xpath///*[@data-testid=\"AppTabBar_Explore_Link\"]/div"
+                ],
+                [
+                    "pierce/[data-testid='AppTabBar_Explore_Link'] > div"
+                ]
+            ],
+            "offsetY": 41.75,
+            "offsetX": 38.125
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Zoekopdracht"
+                ],
+                [
+                    "[data-testid='SearchBox_Search_Input']"
+                ],
+                [
+                    "xpath///*[@data-testid=\"SearchBox_Search_Input\"]"
+                ],
+                [
+                    "pierce/[data-testid='SearchBox_Search_Input']"
+                ]
+            ],
+            "offsetY": 33.5,
+            "offsetX": 17
+        },
+        {
+            "type": "change",
+            "value": "n-va",
+            "selectors": [
+                [
+                    "aria/Zoekopdracht"
+                ],
+                [
+                    "[data-testid='SearchBox_Search_Input']"
+                ],
+                [
+                    "xpath///*[@data-testid=\"SearchBox_Search_Input\"]"
+                ],
+                [
+                    "pierce/[data-testid='SearchBox_Search_Input']"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "html > body > #react-root > div > div > div.r-1f2l425 > main > div > div > div > [data-testid='primaryColumn'] > div > div.r-aqfbo4 > div.r-1e5uvyk > div.r-136ojw6 > div > div > div > div > div.r-16y2uox > div.r-1awozwy > div > div > div > form > div.r-13awgt0 > #typeaheadDropdown-5 > [data-testid='typeaheadResult'] div.r-1iusvr4 > div"
+                ],
+                [
+                    "xpath///*[@data-testid=\"TypeaheadUser\"]/div/div[2]/div"
+                ],
+                [
+                    "pierce/html > body > #react-root > div > div > div.r-1f2l425 > main > div > div > div > [data-testid='primaryColumn'] > div > div.r-aqfbo4 > div.r-1e5uvyk > div.r-136ojw6 > div > div > div > div > div.r-16y2uox > div.r-1awozwy > div > div > div > form > div.r-13awgt0 > #typeaheadDropdown-5 > [data-testid='typeaheadResult'] div.r-1iusvr4 > div"
+                ]
+            ],
+            "offsetY": 10.390625,
+            "offsetX": 89
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div.r-1habvwh div:nth-of-type(4) > div"
+                ],
+                [
+                    "xpath///*[@data-testid=\"UserAvatar-Container-nvakamer\"]/div[2]/div/div[2]/div/a/div[4]/div"
+                ],
+                [
+                    "pierce/div.r-1habvwh div:nth-of-type(4) > div"
+                ]
+            ],
+            "offsetY": 51.5703125,
+            "offsetX": 32
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "[data-testid='swipe-to-dismiss']"
+                ],
+                [
+                    "xpath///*[@data-testid=\"swipe-to-dismiss\"]"
+                ],
+                [
+                    "pierce/[data-testid='swipe-to-dismiss']"
+                ]
+            ],
+            "offsetY": 136,
+            "offsetX": 188
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "#react-root svg"
+                ],
+                [
+                    "xpath///*[@id=\"react-root\"]/div/div/div[2]/main/div/div[2]/button/div/svg"
+                ],
+                [
+                    "pierce/#react-root svg"
+                ]
+            ],
+            "offsetY": 6,
+            "offsetX": 9
+        },
+        {
+            "type": "navigate",
+            "url": "https://x.com/nvakamer",
+            "assertedEvents": [
+                {
+                    "type": "navigation",
+                    "url": "https://x.com/nvakamer",
+                    "title": "(1) N-VA Kamer (@nvakamer) / X"
+                }
+            ]
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div:nth-of-type(3) > div > div > div:nth-of-type(1) > a img"
+                ],
+                [
+                    "xpath///*[@data-testid=\"primaryColumn\"]/div/div[3]/div/div/div[1]/a/div/div[2]/div/img"
+                ],
+                [
+                    "pierce/div:nth-of-type(3) > div > div > div:nth-of-type(1) > a img"
+                ]
+            ],
+            "offsetY": 57,
+            "offsetX": 224
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "#react-root svg"
+                ],
+                [
+                    "xpath///*[@id=\"react-root\"]/div/div/div[2]/main/div/div[2]/button/div/svg"
+                ],
+                [
+                    "pierce/#react-root svg"
+                ]
+            ],
+            "offsetY": 3,
+            "offsetX": 11
+        },
+        {
+            "type": "navigate",
+            "url": "https://x.com/nvakamer",
+            "assertedEvents": [
+                {
+                    "type": "navigation",
+                    "url": "https://x.com/nvakamer",
+                    "title": "(1) N-VA Kamer (@nvakamer) / X"
+                }
+            ]
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div.r-1rtiivn span:nth-of-type(2) > span"
+                ],
+                [
+                    "xpath///*[@data-testid=\"primaryColumn\"]/div/div[3]/div/div/div[1]/div/div[5]/div[1]/a/span[2]/span"
+                ],
+                [
+                    "pierce/div.r-1rtiivn span:nth-of-type(2) > span"
+                ],
+                [
+                    "text/Volgend"
+                ]
+            ],
+            "offsetY": 10.078125,
+            "offsetX": 10.15625
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "[data-testid='ScrollSnap-List'] > div:nth-of-type(2) span"
+                ],
+                [
+                    "xpath///*[@data-testid=\"ScrollSnap-List\"]/div[2]/a/div/div/span"
+                ],
+                [
+                    "pierce/[data-testid='ScrollSnap-List'] > div:nth-of-type(2) span"
+                ],
+                [
+                    "text/Volgers"
+                ]
+            ],
+            "offsetY": 10,
+            "offsetX": 31.953125
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "[data-testid='ScrollSnap-List'] > div:nth-of-type(1) span"
+                ],
+                [
+                    "xpath///*[@data-testid=\"ScrollSnap-List\"]/div[1]/a/div/div/span"
+                ],
+                [
+                    "pierce/[data-testid='ScrollSnap-List'] > div:nth-of-type(1) span"
+                ],
+                [
+                    "text/Geverifieerde"
+                ]
+            ],
+            "offsetY": 14,
+            "offsetX": 96.78125
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "[data-testid='primaryColumn'] > div > div.r-aqfbo4 div.r-136ojw6 svg"
+                ],
+                [
+                    "xpath///*[@data-testid=\"app-bar-back\"]/div/svg"
+                ],
+                [
+                    "pierce/[data-testid='primaryColumn'] > div > div.r-aqfbo4 div.r-136ojw6 svg"
+                ]
+            ],
+            "offsetY": 12,
+            "offsetX": 2
+        },
+        {
+            "type": "navigate",
+            "url": "https://x.com/nvakamer/followers",
+            "assertedEvents": [
+                {
+                    "type": "navigation",
+                    "url": "https://x.com/nvakamer/followers",
+                    "title": "(1) Personen die N-VA Kamer (@nvakamer) volgen / X"
+                }
+            ]
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "[data-testid='primaryColumn'] > div > div.r-aqfbo4 div.r-136ojw6 svg"
+                ],
+                [
+                    "xpath///*[@data-testid=\"app-bar-back\"]/div/svg"
+                ],
+                [
+                    "pierce/[data-testid='primaryColumn'] > div > div.r-aqfbo4 div.r-136ojw6 svg"
+                ]
+            ],
+            "offsetY": 12,
+            "offsetX": 2
+        },
+        {
+            "type": "navigate",
+            "url": "https://x.com/nvakamer/following",
+            "assertedEvents": [
+                {
+                    "type": "navigation",
+                    "url": "https://x.com/nvakamer/following",
+                    "title": "(1) Personen die worden gevolgd door N-VA Kamer (@nvakamer) / X"
+                }
+            ]
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "[data-testid='primaryColumn'] > div > div.r-aqfbo4 div.r-136ojw6 svg"
+                ],
+                [
+                    "xpath///*[@data-testid=\"app-bar-back\"]/div/svg"
+                ],
+                [
+                    "pierce/[data-testid='primaryColumn'] > div > div.r-aqfbo4 div.r-136ojw6 svg"
+                ]
+            ],
+            "offsetY": 12,
+            "offsetX": 9
+        },
+        {
+            "type": "navigate",
+            "url": "https://x.com/nvakamer",
+            "assertedEvents": [
+                {
+                    "type": "navigation",
+                    "url": "https://x.com/nvakamer",
+                    "title": "(1) N-VA Kamer (@nvakamer) / X"
+                }
+            ]
+        }
+    ]
+}
